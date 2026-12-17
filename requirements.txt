@@ -1,0 +1,14 @@
+torch>=2.2
+transformers>=4.45
+datasets>=3.0
+peft>=0.13
+trl>=0.11
+accelerate>=1.0
+bitsandbytes>=0.44; platform_system == "Linux"
+PyYAML>=6.0
+pandas>=2.2
+scikit-learn>=1.5
+streamlit>=1.39
+huggingface_hub>=0.26
+sentencepiece>=0.2
+pytest>=8.0
