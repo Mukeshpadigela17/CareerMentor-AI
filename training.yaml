@@ -1,0 +1,27 @@
+# Review the base model license, hardware requirements, and exact revision before use.
+model:
+  name_or_path: "Qwen/Qwen2.5-1.5B-Instruct"
+  revision: "main"
+  trust_remote_code: false
+
+data:
+  train_file: "data/processed/train.jsonl"
+  validation_file: "data/processed/validation.jsonl"
+
+training:
+  output_dir: "outputs/careermentor-lora"
+  num_train_epochs: 2
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 0.0002
+  max_seq_length: 1024
+  logging_steps: 10
+  save_steps: 100
+  warmup_ratio: 0.03
+  fp16: false
+  bf16: true
+  load_in_4bit: false
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  seed: 42
